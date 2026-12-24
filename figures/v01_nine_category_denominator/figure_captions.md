@@ -1,0 +1,6 @@
+# Figure captions (Manuscript_draft_v0.1.md)
+
+- **Figure 1.** Flow diagram of sample construction: Eurostat ESAW hsw_ph3_08 country-years for 31 countries, 2014–2024 (341 potential country-years), 335 country-years with a D_GE4 total and 335 with a FAT total, 318 valid D_GE4 and 316 valid FAT country-years, main-sample selection (residual share ≤ 0.20 and no break-in-series flag; FAT additionally ≥ 20 fatal accidents), and the 2024 main samples (26 countries for D_GE4; 19 countries for FAT).
+- **Figure 2.** Annual median contact-mode share with interquartile range and number of countries, 2014–2024, main sample: D_GE4 impact with a stationary object (CMI30) and struck by a moving object (CMI40), and FAT impact with a stationary object (CMI30) and struck by a moving object (CMI40); 2020 is shown separately.
+- **Figure 3.** Country-specific contact-mode share in 2024: D_GE4 impact with a stationary object (CMI30) for the 26 main-sample countries and FAT being struck by a moving object (CMI40) for the 19 main-sample countries, ordered by the country-specific share.
+- **Figure 4.** Within-country-year difference between FAT and D_GE4 contact-mode shares (FAT minus D_GE4), pooled main sample and 2024, by contact-mode category.
