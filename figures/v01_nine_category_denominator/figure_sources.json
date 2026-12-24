@@ -1,0 +1,764 @@
+{
+  "manuscript": "Manuscript_draft_v0.1.md",
+  "generated_by": "make_figures.py",
+  "Figure1": {
+    "kind": "flow_diagram",
+    "data": "contact_panel.csv (valid_ge4, valid_fat, main_ge4, main_ge4_b_incl, main_fat, main_fat_b_incl, flag_b, fat_min20) and results_stage2.json (sample_flow)",
+    "nodes": {
+      "potential_country_years": 341,
+      "total_ge4_reported": 335,
+      "total_fat_reported": 335,
+      "valid_ge4": 318,
+      "valid_fat": 316,
+      "excluded_all_zero_ge4": 17,
+      "excluded_all_zero_fat": 19,
+      "ge4_resid_le_0.20": 294,
+      "ge4_excluded_resid_gt20": 24,
+      "fat_resid_le_0.20": 270,
+      "fat_excluded_resid_gt20": 46,
+      "fat_ge20": 217,
+      "fat_excluded_below20": 53,
+      "ge4_main": 264,
+      "fat_main": 194,
+      "ge4_flag_excluded": 30,
+      "fat_flag_excluded": 23,
+      "main_ge4_countries": 29,
+      "main_fat_countries": 26,
+      "main_ge4_2024": 26,
+      "main_fat_2024": 19,
+      "flag_b_country_years": 36,
+      "flag_b_2020_countries": 29
+    }
+  },
+  "Figure2": {
+    "kind": "annual_distribution",
+    "data": "contact_panel.csv (main_ge4, main_fat) and results_stage2.json (annual_medians)",
+    "years": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "n_d_ge4": [
+      27,
+      27,
+      28,
+      26,
+      26,
+      25,
+      1,
+      27,
+      26,
+      25,
+      26
+    ],
+    "n_fat": [
+      21,
+      19,
+      22,
+      18,
+      19,
+      18,
+      1,
+      18,
+      19,
+      20,
+      19
+    ],
+    "D_GE4": {
+      "CMI30": {
+        "median": [
+          0.2786,
+          0.2848,
+          0.2804,
+          0.3022,
+          0.3002,
+          0.3023,
+          0.3272,
+          0.2831,
+          0.2866,
+          0.2885,
+          0.3139
+        ],
+        "q1": [
+          0.2364,
+          0.2458,
+          0.2484,
+          0.2331,
+          0.2404,
+          0.2457,
+          0.3272,
+          0.2352,
+          0.2349,
+          0.2678,
+          0.2769
+        ],
+        "q3": [
+          0.3357,
+          0.3345,
+          0.3401,
+          0.3409,
+          0.3456,
+          0.3517,
+          0.3272,
+          0.3427,
+          0.3558,
+          0.3743,
+          0.3671
+        ]
+      },
+      "CMI40": {
+        "median": [
+          0.1632,
+          0.1632,
+          0.1668,
+          0.1639,
+          0.1679,
+          0.1604,
+          0.0931,
+          0.1528,
+          0.1527,
+          0.1542,
+          0.1505
+        ],
+        "q1": [
+          0.1338,
+          0.1331,
+          0.13,
+          0.133,
+          0.1442,
+          0.1391,
+          0.0931,
+          0.1277,
+          0.1296,
+          0.1322,
+          0.1317
+        ],
+        "q3": [
+          0.2009,
+          0.1938,
+          0.1998,
+          0.1946,
+          0.1989,
+          0.1942,
+          0.0931,
+          0.1737,
+          0.1817,
+          0.1892,
+          0.1789
+        ]
+      }
+    },
+    "FAT": {
+      "CMI30": {
+        "median": [
+          0.2182,
+          0.2609,
+          0.2175,
+          0.2233,
+          0.2043,
+          0.2454,
+          0.25,
+          0.2474,
+          0.2414,
+          0.2578,
+          0.28
+        ],
+        "q1": [
+          0.1696,
+          0.1783,
+          0.1888,
+          0.1892,
+          0.1765,
+          0.1882,
+          0.25,
+          0.2099,
+          0.1613,
+          0.1667,
+          0.2333
+        ],
+        "q3": [
+          0.3023,
+          0.3111,
+          0.284,
+          0.2424,
+          0.2278,
+          0.2941,
+          0.25,
+          0.2773,
+          0.381,
+          0.3008,
+          0.3103
+        ]
+      },
+      "CMI40": {
+        "median": [
+          0.2941,
+          0.3217,
+          0.3423,
+          0.3272,
+          0.3529,
+          0.2903,
+          0.1667,
+          0.2842,
+          0.3056,
+          0.2743,
+          0.25
+        ],
+        "q1": [
+          0.1795,
+          0.1745,
+          0.2222,
+          0.2162,
+          0.25,
+          0.1471,
+          0.1667,
+          0.1538,
+          0.2243,
+          0.2083,
+          0.1949
+        ],
+        "q3": [
+          0.3846,
+          0.3953,
+          0.3716,
+          0.3818,
+          0.3965,
+          0.3467,
+          0.1667,
+          0.3333,
+          0.35,
+          0.3333,
+          0.3103
+        ]
+      }
+    },
+    "separate_year": 2020
+  },
+  "Figure3": {
+    "kind": "country_dot_plot",
+    "data": "contact_panel.csv 2024 main_ge4 rows (26) and main_fat rows (19)",
+    "panel_A": {
+      "metric": "share_cmi30_ge4",
+      "n": 26,
+      "countries_ordered": [
+        "HU",
+        "NL",
+        "BE",
+        "RO",
+        "DE",
+        "IT",
+        "SI",
+        "AT",
+        "IE",
+        "ES",
+        "HR",
+        "PL",
+        "EE",
+        "LU",
+        "MT",
+        "DK",
+        "LT",
+        "FI",
+        "SK",
+        "CY",
+        "SE",
+        "LV",
+        "IS",
+        "BG",
+        "EL",
+        "CH"
+      ],
+      "values": [
+        0.2006,
+        0.2145,
+        0.2415,
+        0.2437,
+        0.2654,
+        0.2735,
+        0.2769,
+        0.2869,
+        0.29,
+        0.295,
+        0.2977,
+        0.2997,
+        0.3099,
+        0.318,
+        0.3381,
+        0.3494,
+        0.3563,
+        0.3604,
+        0.3671,
+        0.3675,
+        0.377,
+        0.3817,
+        0.3948,
+        0.4008,
+        0.5059,
+        0.5161
+      ],
+      "median": 0.3139,
+      "min": [
+        "HU",
+        0.200589
+      ],
+      "max": [
+        "CH",
+        0.516064
+      ]
+    },
+    "panel_B": {
+      "metric": "share_cmi40_fat",
+      "n": 19,
+      "countries_ordered": [
+        "NL",
+        "FR",
+        "EL",
+        "NO",
+        "PT",
+        "HU",
+        "FI",
+        "AT",
+        "ES",
+        "SE",
+        "BE",
+        "CH",
+        "LT",
+        "DK",
+        "RO",
+        "DE",
+        "PL",
+        "LV",
+        "BG"
+      ],
+      "values": [
+        0.0833,
+        0.1529,
+        0.1636,
+        0.1905,
+        0.1949,
+        0.2025,
+        0.2286,
+        0.233,
+        0.2406,
+        0.25,
+        0.2941,
+        0.2963,
+        0.3,
+        0.3103,
+        0.319,
+        0.3305,
+        0.348,
+        0.4,
+        0.4125
+      ],
+      "median": 0.25,
+      "min": [
+        "NL",
+        0.083333
+      ],
+      "max": [
+        "BG",
+        0.4125
+      ]
+    }
+  },
+  "Figure4": {
+    "kind": "paired_difference_by_category",
+    "data": "results_stage2.json (fat_minus_ge4.pooled, fat_minus_ge4.y2024)",
+    "pooled": {
+      "CMI70": {
+        "diff_median": -0.1354,
+        "q1": -0.2074,
+        "q3": -0.0641,
+        "n_up": 0,
+        "n_down": 180
+      },
+      "CMI50": {
+        "diff_median": -0.1296,
+        "q1": -0.1767,
+        "q3": -0.0816,
+        "n_up": 3,
+        "n_down": 180,
+        "ci95": [
+          -0.1575,
+          -0.091,
+          -0.13
+        ],
+        "tests_country_mean": {
+          "n": 25,
+          "median": -0.1373,
+          "mean": -0.1377,
+          "wilcoxon": {
+            "n_nonzero": 25,
+            "W_plus": 0,
+            "n_ties": 0,
+            "z": -4.372,
+            "p_two_sided": 0.0
+          },
+          "permutation": {
+            "n": 25,
+            "p_two_sided": 0.0
+          },
+          "permutation_median": {
+            "n": 25,
+            "p_two_sided": 0.0003
+          },
+          "sign_test": {
+            "n_nonzero": 25,
+            "n_pos": 0,
+            "n_neg": 25,
+            "p_two_sided": 0.0
+          }
+        }
+      },
+      "CMI30": {
+        "diff_median": -0.055,
+        "q1": -0.1344,
+        "q3": 0.0221,
+        "n_up": 59,
+        "n_down": 124,
+        "ci95": [
+          -0.1108,
+          -0.0119,
+          -0.055
+        ],
+        "tests_country_mean": {
+          "n": 25,
+          "median": -0.0817,
+          "mean": -0.0496,
+          "wilcoxon": {
+            "n_nonzero": 25,
+            "W_plus": 82.0,
+            "n_ties": 0,
+            "z": -2.166,
+            "p_two_sided": 0.0303
+          },
+          "permutation": {
+            "n": 25,
+            "p_two_sided": 0.0263
+          },
+          "permutation_median": {
+            "n": 25,
+            "p_two_sided": 0.0212
+          },
+          "sign_test": {
+            "n_nonzero": 25,
+            "n_pos": 9,
+            "n_neg": 16,
+            "p_two_sided": 0.2295
+          }
+        }
+      },
+      "CMI80": {
+        "diff_median": -0.0153,
+        "q1": -0.0316,
+        "q3": -0.0013,
+        "n_up": 43,
+        "n_down": 140
+      },
+      "CMI90": {
+        "diff_median": -0.0005,
+        "q1": -0.0155,
+        "q3": 0.0218,
+        "n_up": 69,
+        "n_down": 97
+      },
+      "CMI10": {
+        "diff_median": 0.0307,
+        "q1": 0.0062,
+        "q3": 0.058,
+        "n_up": 152,
+        "n_down": 31
+      },
+      "CMI20": {
+        "diff_median": 0.0435,
+        "q1": 0.0212,
+        "q3": 0.0745,
+        "n_up": 153,
+        "n_down": 17
+      },
+      "CMI60": {
+        "diff_median": 0.0841,
+        "q1": 0.0186,
+        "q3": 0.1772,
+        "n_up": 149,
+        "n_down": 34,
+        "ci95": [
+          0.0417,
+          0.1332,
+          0.0828
+        ],
+        "tests_country_mean": {
+          "n": 25,
+          "median": 0.0801,
+          "mean": 0.1045,
+          "wilcoxon": {
+            "n_nonzero": 25,
+            "W_plus": 314.0,
+            "n_ties": 0,
+            "z": 4.076,
+            "p_two_sided": 0.0
+          },
+          "permutation": {
+            "n": 25,
+            "p_two_sided": 0.0
+          },
+          "permutation_median": {
+            "n": 25,
+            "p_two_sided": 0.0003
+          },
+          "sign_test": {
+            "n_nonzero": 25,
+            "n_pos": 22,
+            "n_neg": 3,
+            "p_two_sided": 0.0002
+          }
+        }
+      },
+      "CMI40": {
+        "diff_median": 0.1397,
+        "q1": 0.0742,
+        "q3": 0.203,
+        "n_up": 172,
+        "n_down": 11,
+        "ci95": [
+          0.1111,
+          0.1734,
+          0.1397
+        ],
+        "tests_country_mean": {
+          "n": 25,
+          "median": 0.1442,
+          "mean": 0.1553,
+          "wilcoxon": {
+            "n_nonzero": 25,
+            "W_plus": 323.0,
+            "n_ties": 0,
+            "z": 4.319,
+            "p_two_sided": 0.0
+          },
+          "permutation": {
+            "n": 25,
+            "p_two_sided": 0.0
+          },
+          "permutation_median": {
+            "n": 25,
+            "p_two_sided": 0.0003
+          },
+          "sign_test": {
+            "n_nonzero": 25,
+            "n_pos": 24,
+            "n_neg": 1,
+            "p_two_sided": 0.0
+          }
+        }
+      }
+    },
+    "y2024": {
+      "CMI70": {
+        "diff_median": -0.1402,
+        "n_up": 0,
+        "n_down": 16
+      },
+      "CMI50": {
+        "diff_median": -0.1414,
+        "n_up": 0,
+        "n_down": 16,
+        "ci95": [
+          -0.1734,
+          -0.099,
+          -0.1414
+        ],
+        "tests": {
+          "n": 16,
+          "median": -0.1414,
+          "mean": -0.1405,
+          "wilcoxon": {
+            "n_nonzero": 16,
+            "W_plus": 0,
+            "n_ties": 0,
+            "z": -3.516,
+            "p_two_sided": 0.0004
+          },
+          "permutation": {
+            "n": 16,
+            "p_two_sided": 0.0001
+          },
+          "permutation_median": {
+            "n": 16,
+            "p_two_sided": 0.0037
+          },
+          "sign_test": {
+            "n_nonzero": 16,
+            "n_pos": 0,
+            "n_neg": 16,
+            "p_two_sided": 0.0
+          }
+        }
+      },
+      "CMI30": {
+        "diff_median": -0.0463,
+        "n_up": 5,
+        "n_down": 11,
+        "ci95": [
+          -0.1133,
+          0.0208,
+          -0.0463
+        ],
+        "tests": {
+          "n": 16,
+          "median": -0.0463,
+          "mean": -0.0391,
+          "wilcoxon": {
+            "n_nonzero": 16,
+            "W_plus": 35.0,
+            "n_ties": 0,
+            "z": -1.706,
+            "p_two_sided": 0.0879
+          },
+          "permutation": {
+            "n": 16,
+            "p_two_sided": 0.1511
+          },
+          "permutation_median": {
+            "n": 16,
+            "p_two_sided": 0.0319
+          },
+          "sign_test": {
+            "n_nonzero": 16,
+            "n_pos": 5,
+            "n_neg": 11,
+            "p_two_sided": 0.2101
+          }
+        }
+      },
+      "CMI80": {
+        "diff_median": -0.0168,
+        "n_up": 3,
+        "n_down": 13
+      },
+      "CMI90": {
+        "diff_median": 0.0,
+        "n_up": 6,
+        "n_down": 6
+      },
+      "CMI10": {
+        "diff_median": 0.0222,
+        "n_up": 14,
+        "n_down": 2
+      },
+      "CMI20": {
+        "diff_median": 0.0477,
+        "n_up": 14,
+        "n_down": 1
+      },
+      "CMI60": {
+        "diff_median": 0.0878,
+        "n_up": 14,
+        "n_down": 2,
+        "ci95": [
+          0.0212,
+          0.1904,
+          0.0878
+        ],
+        "tests": {
+          "n": 16,
+          "median": 0.0878,
+          "mean": 0.1182,
+          "wilcoxon": {
+            "n_nonzero": 16,
+            "W_plus": 125.0,
+            "n_ties": 0,
+            "z": 2.947,
+            "p_two_sided": 0.0032
+          },
+          "permutation": {
+            "n": 16,
+            "p_two_sided": 0.0016
+          },
+          "permutation_median": {
+            "n": 16,
+            "p_two_sided": 0.0042
+          },
+          "sign_test": {
+            "n_nonzero": 16,
+            "n_pos": 14,
+            "n_neg": 2,
+            "p_two_sided": 0.0042
+          }
+        }
+      },
+      "CMI40": {
+        "diff_median": 0.1404,
+        "n_up": 16,
+        "n_down": 0,
+        "ci95": [
+          0.0944,
+          0.1637,
+          0.1404
+        ],
+        "tests": {
+          "n": 16,
+          "median": 0.1404,
+          "mean": 0.1275,
+          "wilcoxon": {
+            "n_nonzero": 16,
+            "W_plus": 136.0,
+            "n_ties": 0,
+            "z": 3.516,
+            "p_two_sided": 0.0004
+          },
+          "permutation": {
+            "n": 16,
+            "p_two_sided": 0.0001
+          },
+          "permutation_median": {
+            "n": 16,
+            "p_two_sided": 0.0046
+          },
+          "sign_test": {
+            "n_nonzero": 16,
+            "n_pos": 16,
+            "n_neg": 0,
+            "p_two_sided": 0.0
+          }
+        }
+      }
+    },
+    "order": [
+      "CMI70",
+      "CMI50",
+      "CMI30",
+      "CMI80",
+      "CMI90",
+      "CMI10",
+      "CMI20",
+      "CMI60",
+      "CMI40"
+    ]
+  },
+  "captions_file": "figure_captions.md",
+  "asserts": {
+    "panel_rows": 341,
+    "valid_ge4": 318,
+    "valid_fat": 316,
+    "main_ge4": 264,
+    "main_fat": 194,
+    "flag_b_country_years": 36,
+    "main_ge4_2024": 26,
+    "main_fat_2024": 19,
+    "d_ge4_cmi30_2024_median": 0.3139,
+    "fat_cmi40_2024_median": 0.25,
+    "paired_2024_n": 16,
+    "paired_pooled_n": 183,
+    "paired_pooled_cmi40_diff": 0.1397
+  }
+}
